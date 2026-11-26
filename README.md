@@ -23,15 +23,15 @@ The client will be added Maven Central soon.
 
 ## BuildVu #
 
-Full usage for connecting to [BuildVu can be found here]([https://support.idrsolutions.com](https://www.idrsolutions.com/docs/buildvu/tutorials/cloud/).
+Full usage for connecting to [BuildVu can be found here](https://www.idrsolutions.com/docs/buildvu/tutorials/cloud/languages/access-buildvu-using-java).
 
 ## JPedal #
 
-Full usage for connecting to [JPedal can be found here]([https://support.idrsolutions.com](https://www.idrsolutions.com/docs/jpedal/tutorials/cloud/).
+Full usage for connecting to [JPedal can be found here](https://www.idrsolutions.com/docs/jpedal/host-a-web-service/).
 
 ## Formvu #
 
-Full usage for connecting to [FormVu can be found here]([https://support.idrsolutions.com](https://www.idrsolutions.com/docs/formvu/tutorials/cloud/).
+Full usage for connecting to [FormVu can be found here](https://www.idrsolutions.com/docs/formvu/tutorials/cloud/languages/access-formvu-using-java).
 
 
 # Who do I talk to? #
